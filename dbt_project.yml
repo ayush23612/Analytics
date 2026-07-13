@@ -42,4 +42,5 @@ models:
     # example:
     #   +materialized: table
       staging:
-        +schema: '{{ env_var("DBT_SILVER_SCHEMA","DBT_RSINGAMSETTY")}}'
+        +schema: '{{ env_var("DBT_SILVER_SCHEMA","DBT_RSINGAMSETTY") }}'
+ 
